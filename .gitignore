@@ -1,0 +1,23 @@
+# Data (never commit raw data)
+data/
+*.csv
+*.parquet
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models
+models/
+*.pkl
+*.joblib
+*.txt.model
+
+# Secrets
+.env
+*.key
+
+# OS / editor
+.DS_Store
